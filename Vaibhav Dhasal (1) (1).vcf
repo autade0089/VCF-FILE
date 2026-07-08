@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Dhasal;Vaibhav;;;
+FN:Vaibhav Dhasal
+ORG:Dawell LifeScience Pvt. Ltd.;
+TITLE:Director - Sales
+TEL;type=CELL;type=VOICE:+91 77965 50505
+TEL;type=WORK:+91 98506 47444
+EMAIL;type=INTERNET;type=WORK:vaibhav.dhasal@dawelllifescience.com
+EMAIL;type=INTERNET;type=WORK:info@dawelllifescience.com
+item1.ADR;type=WORK:;;Pune Office;;;;India
+item2.ADR;type=WORK:;;Delhi Office;;;;India
+URL:https://www.dawelllifescience.com
+URL:https://www.linkedin.com/company/dawell-lifescience/
+URL:https://www.instagram.com/dawelllifescience
+URL:https://youtube.com/@dawelllifescience
+URL:https://x.com/dawelifescience
+END:VCARD
